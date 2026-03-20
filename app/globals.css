@@ -1,0 +1,44 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --cream: #fdf6ec; --warm-white: #fefaf4;
+  --sage: #8faa8b; --sage-light: #b8d4b4; --sage-dark: #5c7a58;
+  --dusty-rose: #e8a0a8; --peach: #f2c4a0; --sky: #a8c9d8;
+  --sky-light: #d4e8f0; --golden: #d4a84b; --golden-light: #f0d080;
+  --brown-warm: #8b6a4a; --text-dark: #4a3728; --text-medium: #7a6055; --text-light: #a09088;
+}
+
+body { background-color: var(--cream); font-family: 'Nunito', sans-serif; color: var(--text-dark); min-height: 100vh; overflow-x: hidden; transition: background-color 1s ease; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--sage-light); border-radius: 4px; }
+
+@keyframes float { 0%,100%{transform:translateY(0)rotate(0deg)}33%{transform:translateY(-8px)rotate(2deg)}66%{transform:translateY(-4px)rotate(-1deg)} }
+@keyframes sway { 0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)} }
+@keyframes bloom { 0%{transform:scale(0)rotate(-10deg);opacity:0}60%{transform:scale(1.15)rotate(3deg)}100%{transform:scale(1)rotate(0deg);opacity:1} }
+@keyframes fadeIn { from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)} }
+@keyframes shimmer { 0%,100%{opacity:0.4;transform:scale(1)}50%{opacity:1;transform:scale(1.2)} }
+@keyframes bounce-gentle { 0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)} }
+@keyframes pulse-soft { 0%,100%{transform:scale(1)}50%{transform:scale(1.05)} }
+@keyframes petal-fall { 0%{transform:translateY(-20px)rotate(0deg);opacity:.7}100%{transform:translateY(110vh)rotate(360deg);opacity:0} }
+@keyframes rain-fall { 0%{transform:translateY(-10px)rotate(15deg);opacity:0}10%{opacity:.6}90%{opacity:.6}100%{transform:translateY(110vh)rotate(15deg);opacity:0} }
+@keyframes snow-fall { 0%{transform:translateY(-10px)rotate(0deg)translateX(0);opacity:0}10%{opacity:.85}50%{transform:translateY(50vh)rotate(180deg)translateX(20px)}90%{opacity:.85}100%{transform:translateY(110vh)rotate(360deg)translateX(-10px);opacity:0} }
+@keyframes fog-drift { 0%{transform:translateX(-5%);opacity:.5}50%{transform:translateX(5%);opacity:.3}100%{transform:translateX(-5%);opacity:.5} }
+@keyframes leaf-drift { 0%{transform:translateY(-20px)rotate(0deg)translateX(0);opacity:.9}25%{transform:translateY(25vh)rotate(90deg)translateX(30px)}50%{transform:translateY(50vh)rotate(180deg)translateX(-20px)}75%{transform:translateY(75vh)rotate(270deg)translateX(25px)}100%{transform:translateY(110vh)rotate(360deg)translateX(0);opacity:0} }
+@keyframes glow-pulse { 0%,100%{filter:drop-shadow(0 0 6px rgba(255,220,80,.6))}50%{filter:drop-shadow(0 0 18px rgba(255,220,80,1))} }
+@keyframes rainbow-hue { 0%{filter:hue-rotate(0deg)saturate(1.5)}100%{filter:hue-rotate(360deg)saturate(1.5)} }
+@keyframes badge-pop { 0%{transform:scale(0)rotate(-15deg);opacity:0}70%{transform:scale(1.2)rotate(5deg)}100%{transform:scale(1)rotate(0deg);opacity:1} }
+@keyframes grow-in { 0%{transform:translateX(-50%)translateY(-100%)scale(.2);opacity:0;filter:blur(4px)}60%{transform:translateX(-50%)translateY(-100%)scale(1.1);filter:blur(0)}100%{transform:translateX(-50%)translateY(-100%)scale(1);opacity:1} }
+@keyframes twinkle { 0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)} }
+@keyframes aurora { 0%,100%{opacity:.3;transform:translateX(0)}50%{opacity:.6;transform:translateX(30px)} }
+
+.animate-float{animation:float 4s ease-in-out infinite}
+.animate-sway{animation:sway 3s ease-in-out infinite}
+.animate-bloom{animation:bloom .6s cubic-bezier(.34,1.56,.64,1) forwards}
+.animate-fade-in{animation:fadeIn .5s ease forwards}
+.animate-shimmer{animation:shimmer 2s ease-in-out infinite}
+.animate-bounce-gentle{animation:bounce-gentle 2s ease-in-out infinite}
+.animate-pulse-soft{animation:pulse-soft 3s ease-in-out infinite}
+.animate-glow{animation:glow-pulse 2s ease-in-out infinite}
+.animate-rainbow{animation:rainbow-hue 4s linear infinite}
+.animate-grow-in{animation:grow-in .7s cubic-bezier(.34,1.56,.64,1) forwards}
